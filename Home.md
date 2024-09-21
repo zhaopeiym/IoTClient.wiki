@@ -1,1 +1,1 @@
-Welcome to the IoTClient wiki!
+[S7 1200 1500 Notes](https://github.com/zhaopeiym/IoTClient/wiki/S7-1200-1500-Notes)
